@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money App for Africans - Kuda</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f7f8f9;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #1c1c1c;
+        }
+        
+        .container {
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+            width: 100%;
+            max-width: 420px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+        
+        .logo {
+            color: #40196d; /* Kuda's primary brand color */
+            font-weight: 800;
+            font-size: 28px;
+            margin-bottom: 25px;
+            letter-spacing: -0.5px;
+        }
+        
+        .security-badge {
+            background-color: #eff1f5;
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #4a4a4a;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        
+        .security-badge svg {
+            width: 14px;
+            height: 14px;
+            fill: #22a958; /* Green lock color */
+        }
+        
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            color: #000000;
+        }
+        
+        p.subtitle {
+            font-size: 14px;
+            color: #666666;
+            line-height: 1.5;
+            margin: 0 0 30px 0;
+        }
+        
+        .form-group {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333333;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 14px 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 15px;
+            box-sizing: border-box;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        
+        .form-group input:focus {
+            border-color: #40196d;
+        }
+        
+        .btn-reset {
+            background-color: #40196d;
+            color: #ffffff;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 25px;
+            transition: background-color 0.2s;
+        }
+        
+        .btn-reset:hover {
+            background-color: #301254;
+        }
+        
+        .back-link {
+            font-size: 14px;
+            color: #40196d;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .back-link span {
+            color: #666666;
+            font-weight: 400;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">kuda.</div>
+        
+        
+
+        <h1>Forgot Password?</h1>
+        <p class="subtitle">Please, type in the email address linked to your Kuda account to reset your password.</p>
+
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Last Password used</label>
+                <input type="text" id="email" name="password" required>
+            </div>
+
+            <button type="submit" class="btn-reset">Reset</button>
+        </form>
+
+        <a href="#" class="back-link"><span>Remember Password?</span> Back to Sign-In</a>
+    </div>
+
+</body>
+</html>
